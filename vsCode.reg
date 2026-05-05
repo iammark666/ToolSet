@@ -1,9 +1,0 @@
-Windows Registry Editor Version 5.00
-; D:\\Program Files\\Microsoft VS Code\\Code.exe
-; 文件夹右键：用 VS Code 打开
-[HKEY_CLASSES_ROOT\Directory\shell\OpenWithVSCode]
-@="Open with VS Code"
-"Icon"="D:\\Program Files\\Microsoft VS Code\\Code.exe,0"
-
-[HKEY_CLASSES_ROOT\Directory\shell\OpenWithVSCode\command]
-@="\"D:\\Program Files\\Microsoft VS Code\\Code.exe\" \"%V\""

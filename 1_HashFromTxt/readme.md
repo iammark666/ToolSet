@@ -7,7 +7,7 @@
         bat脚本： @echo off后面添加：chcp 65001 >nul
     2-AI生成一个读取txt中文件内容并识别为hex的函数； 
 ## 测试结果
-![image](./image.png)
-    ![alt text](image-1.png)
-    测试标准来源：
-    ![RUNOOB 图标](https://static.jyshare.com/images/runoob-logo.png)
+   ![测试结果](./images/image.png)
+   
+    测试标准来源：    《SHA1.pdf》
+   ![标准结果](./images/image-2.png)
